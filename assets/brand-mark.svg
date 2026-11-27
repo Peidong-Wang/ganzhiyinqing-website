@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="感知引擎图形标志">
+  <title>感知引擎图形标志</title>
+  <path fill="none" stroke="#2147A8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M55 16H33C22.5 16 14 24.5 14 35V61C14 71.5 22.5 80 33 80H61C71.5 80 80 71.5 80 61V52"/>
+  <path fill="none" stroke="#2147A8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M31 58V47M44 58V36M57 58V47L72 32"/>
+  <rect x="77" y="14" width="14" height="14" rx="3" fill="#0A8C36"/>
+</svg>
