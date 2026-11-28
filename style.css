@@ -98,12 +98,21 @@ h3 { font-size: 1.4rem; font-weight: 720; }
 .video-cover:hover .video-play { background: var(--accent-dark); }
 .demo-grid h3 { margin: 17px 0 7px; }
 
-.about-grid { display: grid; grid-template-columns: 1.08fr 1fr; gap: 50px; align-items: center; }
+.about-grid { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 42px; align-items: center; }
 .about p { margin-top: 13px; }
-.contact { background: #edf3fd; border: 1px solid #dce6f8; padding: 28px 30px; border-radius: 14px; }
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 28px 30px;
+  border: 1px solid #dce6f8;
+  border-radius: 14px;
+  background: #edf3fd;
+}
 .contact h2 { font-size: 1.65rem; }
 .email { display: inline-block; color: var(--accent-dark); margin-top: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
-.contact-qr { height: auto; margin-top: 16px; }
+.contact-qr { height: auto; border-radius: 8px; }
 .footer { background: #f3f5fc; border-top: 1px solid var(--line); }
 .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 24px; }
 .footer p { color: var(--muted); font-size: .875rem; }
@@ -116,6 +125,9 @@ dialog video { display: block; width: 100%; max-height: calc(100dvh - 138px); as
 .player-fallback { margin-top: 9px; font-size: .875rem; }
 .player-fallback a { color: var(--accent-dark); text-decoration: underline; }
 
+@media (max-width: 1000px) {
+  .about-grid { grid-template-columns: 1fr; gap: 24px; }
+}
 @media (max-width: 900px) {
   .wrap { width: calc(100% - 56px); }
   .hero-grid { min-height: 480px; }
@@ -137,10 +149,10 @@ dialog video { display: block; width: 100%; max-height: calc(100dvh - 138px); as
   .art-caption { right: 0; }
   .section { padding: 48px 0 54px; }
   .section-head { align-items: start; flex-direction: column; margin-bottom: 20px; }
-  .product-grid, .demo-grid, .about-grid { grid-template-columns: 1fr; gap: 24px; }
+  .product-grid, .demo-grid { grid-template-columns: 1fr; gap: 24px; }
   .product-copy { padding: 20px; }
-  .about-grid { gap: 24px; }
-  .contact { padding: 22px; }
+  .contact { grid-template-columns: minmax(0, 1fr); padding: 22px; }
+  .contact-qr { justify-self: center; }
   .footer-row { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
