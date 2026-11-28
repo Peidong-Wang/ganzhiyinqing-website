@@ -103,6 +103,7 @@ h3 { font-size: 1.4rem; font-weight: 720; }
 .contact { background: #edf3fd; border: 1px solid #dce6f8; padding: 28px 30px; border-radius: 14px; }
 .contact h2 { font-size: 1.65rem; }
 .email { display: inline-block; color: var(--accent-dark); margin-top: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.contact-qr { height: auto; margin-top: 16px; }
 .footer { background: #f3f5fc; border-top: 1px solid var(--line); }
 .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 24px; }
 .footer p { color: var(--muted); font-size: .875rem; }
