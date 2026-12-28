@@ -158,3 +158,12 @@ dialog video { display: block; width: 100%; max-height: calc(100dvh - 138px); as
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.featured-demo { display:grid; grid-template-columns:1.48fr 1fr; gap:clamp(24px,4vw,54px); align-items:center; margin-bottom:42px; }
+.feature-copy { min-width:0; }
+.case-label { color:var(--accent); font-weight:650; font-size:.94rem; }
+.case-label span { color:var(--muted); font-size:.875rem; margin-left:12px; font-variant-numeric:tabular-nums; }
+.feature-copy h3 { font-size:clamp(1.6rem,2.3vw,2.05rem); line-height:1.32; margin-block:12px; }
+.feature-copy p:not(.case-label) { color:var(--muted); margin-top:10px; }
+@media (max-width:850px) { .featured-demo { grid-template-columns:1fr; gap:18px; margin-bottom:32px; } }
+@media (max-width:380px) { .actions .button { padding-inline:14px; } }

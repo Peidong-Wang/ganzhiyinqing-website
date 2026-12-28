@@ -7,7 +7,7 @@ let activeCover;
 document.querySelectorAll("[data-demo]").forEach((cover) => {
   cover.addEventListener("click", () => {
     const article = cover.closest("article");
-    const source = `assets/${cover.dataset.demo}-demo.mp4`;
+    const source = `assets/${cover.dataset.demo}-demo.mp4?v=20261228`;
     activeCover = cover;
     title.textContent = article.querySelector("h3").textContent;
     directLink.href = source;
